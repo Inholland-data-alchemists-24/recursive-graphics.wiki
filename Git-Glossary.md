@@ -34,7 +34,7 @@ I deleted the local stale branch `GUI` and I start work my new branch `tree-plot
 
 
 
-#### origin
+### origin
 In Git, "origin" is a shorthand name for the remote repository that a project was originally cloned from. More precisely, it is used instead of that original repository's URL - and thereby makes referencing much easier. 
 For example you might have noticed that your IDE's "git view" lists remote and local branches separately from the remote-tracking branches (e.g. PyCharm) and all the remote branches are prefixed with the `origin/`, or you may use the `git branch -r` command in your terminal to list all the branches that are present on the remote. 
 
