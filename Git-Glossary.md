@@ -49,6 +49,6 @@ git branch -r
 ```
 - `git fetch`: updates the view of remote branches.
 - `git branch`: lists branches (by default it lists only local branches with non info about tracking).
-- `-r`: from "remote", it a flag to the `git branch` command that makes it list remote branches instead._
+- `-r`: from "remote", it a flag to the `git branch` command that makes it list remote branches instead.
 
 I case you want to display more information about local branches and the tracking information (so which remote branch each of the local branches tracks).
