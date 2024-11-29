@@ -41,15 +41,13 @@ For example you might have noticed that your IDE's "git view" lists remote and l
 ```bash
 git branch -r
 ```
-_The above command lists all the remote branches that are currently cached on your system's git.
-`git branch`: list branches
-`-r`: remote_
+_The above command lists all the remote branches that are currently cached on your system's git._
 
 ```bash
 git fetch
 git branch -r
 ```
-_- `git fetch`: updates the view of remote branches.
+- `git fetch`: updates the view of remote branches.
 - `git branch`: lists branches (by default it lists only local branches with non info about tracking).
 - `-r`: from "remote", it a flag to the `git branch` command that makes it list remote branches instead._
 
