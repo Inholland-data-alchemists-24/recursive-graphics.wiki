@@ -18,7 +18,7 @@ This command may help detect such discrepancies as here the tree-plotting branch
 ![image](https://github.com/user-attachments/assets/02f450a2-c711-40fd-aace-84d44df16f43)
 
 ### stale branch
-A stale branch is a remote tracking branch which no longer tracks anything because the actual branch in the remote repository has been deleted. In the above screenshot there's still `GUI` branch in my local branches, but I know it has been deleted on the remote. I know that this branch will not longer be of use, since it has been replaced with `GUI-dev` and can be removed. I know it is only a local branch and does not track a remote, as we can confirm in the IDE (you can see there is no remote branch `origin/GUI` indicated next to the `GUI` branch as there is next to others:
+A stale branch is a remote tracking branch which no longer tracks anything because the actual branch in the remote repository has been deleted. In the above screenshot there's still `GUI` branch in my local branches, but I know it has been deleted on the remote. I know that this branch will not longer be of use, since it has been replaced with a cleaned and rebased `GUI-dev` and can be removed. I know it is only a local branch and does not track a remote, as we can confirm in the IDE (you can see there is no remote branch `origin/GUI` indicated next to the `GUI` branch as there is next to others:
 
 ![image](https://github.com/user-attachments/assets/50ec691c-b074-4bde-98fb-9b9efdf3a445)
 
@@ -28,11 +28,11 @@ git branch -vv
 ```
 ![image](https://github.com/user-attachments/assets/b884183a-69e3-4a7f-aaa8-8ebc48338460)
 
-I deleted the local stale branch `GUI` and I start work my new branch `tree-plotting-mod` where I will modify things introduced in branch `tree-plotting` and push it to the remote repository afterwards.
+I deleted the local stale branch `GUI` and I start work my new branch `tree-plotting-mod` where I will modify things introduced in branch `tree-plotting` and push it to the remote repository afterwards. Before I push my branch it is not yet linked to track remote branch as you can see on the screenshot, but it will be tracking the branch on origin as soon as I push it. 
 
 ![image](https://github.com/user-attachments/assets/de3b2342-25a1-4deb-ad37-dc4a0e7ed3cf)
 
-
+You can "branch-off" any branch or commit in the middle of the branch you wish. I.e. If you wish to start from a commit X on branch dev because it contains just the changes you need, choose "New Branch" right clicking on the commit in your IDE or do it via GitHub interface. Do not forget to do fetch if you do it on remote, else you may not yet see the newly created remote branch in your IDE (IDE may also do it automatically at certain time interval).
 
 ### origin
 In Git, "origin" is a shorthand name for the remote repository that a project was originally cloned from. More precisely, it is used instead of that original repository's URL - and thereby makes referencing much easier. 
@@ -51,4 +51,4 @@ git branch -r
 - `git branch`: lists branches (by default it lists only local branches with non info about tracking).
 - `-r`: from "remote", it a flag to the `git branch` command that makes it list remote branches instead.
 
-I case you want to display more information about local branches and the tracking information (so which remote branch each of the local branches tracks).
+In case you want to display more information about local branches and the tracking information (so which remote branch each of the local branches tracks).
