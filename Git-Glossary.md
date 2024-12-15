@@ -52,3 +52,8 @@ git branch -r
 - `-r`: from "remote", it a flag to the `git branch` command that makes it list remote branches instead.
 
 In case you want to display more information about local branches and the tracking information (so which remote branch each of the local branches tracks).
+
+### force-pushes on feature branches
+
+You might've noticed the problem when we were first practicing git and made toy commits and PRs on our dev branch and force-push was required to clean it all up.
+Force-pushing means overwriting history of commits. How version control works it let's you track what happens step by step, but if you commit something wrong (e.g. your credentials) and need to necessarily get rid of it, you do force-push to overwrite commits, get rid of some, etc. Force-pushing is useful for a single person working on their own to modify commit history as they wish, in collaborative environment it causes just the type of problems we expected. It is still very useful to put those little changes we forgot about into a single commit back in history of our branch that we'd otherwise need to create a separate commit. Undoubtedly it helps having things organised. That is why it is used and it is fine to use it on your own branch, but I want to show a simple little trick to get the latest updates from your colleague's branch without having to worry about facing the problem of disparate history between what you have locally (previous version of your colleague's branch) and what is the newest version of your colleague's branch—and it does not involve deleting your local version of it. Simply checkout the `origin/your-colleagues-branch` and that's it!
